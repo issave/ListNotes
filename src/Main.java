@@ -69,8 +69,7 @@ void main() {
         breakStuff.add(dumb);
     }
 
-    Scanner scanner = new Scanner(System.in);
-    String hi = scanner.next();
+
 
 
 }
